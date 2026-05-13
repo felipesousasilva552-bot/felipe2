@@ -1,0 +1,115 @@
+/* --- IMPORTAÇÃO DE FONTES --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+/* --- VARIÁVEIS DE CORES --- */
+:root {
+    --azul-nobre: #1a2a6c;
+    --dourado: #c5a059;
+    --cinza-fundo: #f8f9fa;
+    --branco: #ffffff;
+    --texto: #2d3436;
+}
+
+/* --- RESET E GERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cinza-fundo);
+    color: var(--texto);
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+/* --- MENU TOTALMENTE CENTRALIZADO --- */
+.menu-principal {
+    background-color: rgba(26, 42, 108, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;          /* Ativa o Flexbox */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+#menu-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#menu-list li {
+    margin: 0 15px; /* Espaçamento entre os itens */
+}
+
+#menu-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+#menu-list a:hover {
+    color: var(--dourado);
+}
+
+/* --- ESTILOS DE PÁGINA (CAPAS) --- */
+.capa-slide {
+    background: var(--azul-nobre);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.tag-historia {
+    background: var(--dourado);
+    color: var(--azul-nobre);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+/* --- CARD DE CONTEÚDO --- */
+.conteudo-card {
+    max-width: 900px;
+    width: 95%;
+    margin: -30px auto 50px;
+    background: var(--branco);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* --- TABELAS --- */
+table {
+    width: 100%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+table td, table th {
+    padding: 12px;
+    border: 1px solid #eee;
+}
+
+/* --- RODAPÉ --- */
+.rodape {
+    text-align: center;
+    padding: 40px;
+    color: #777;
+    font-size: 0.8rem;
+}
